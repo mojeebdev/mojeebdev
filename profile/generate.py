@@ -158,7 +158,7 @@ def card(data, dots, theme):
     row(877,"Experience","12+ yrs Web2 / 4+ yrs Web3")
     heading(920,"05 / CONTACT")
     s += [text(350,953,"hello@mojeeb.xyz  /  mojeeb@blindspotlab.xyz",15),
-          text(350,979,"mojeeb.xyz  ·  X @MojeebMotion  ·  LinkedIn /in/tmojeeb",13,"muted"),
+          text(350,979,"mojeeb.xyz  ·  X @mojeebdev  ·  LinkedIn /in/mojeebtitilayo",13,"muted"),
           text(28,1017,"mojeebdev@github:~ $",14,"muted"),
           '<rect class="cursor" x="214" y="1004" width="9" height="16"/>',
           text(771,1017,"READY FOR THE NEXT BUILD.",12,"accent"),'</svg>']
