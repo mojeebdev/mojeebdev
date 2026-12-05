@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   authors: [{ name: person.name, url: `${BASE_URL}/about` }],
   creator: person.name,
   alternates: { canonical: "/" },
-  openGraph: { type: "profile", siteName: person.name, locale: "en_US", url: BASE_URL, title, description, firstName: person.givenName, lastName: person.familyName, username: "MojeebMotion" },
-  twitter: { card: "summary_large_image", site: "@MojeebMotion", creator: "@MojeebMotion", title, description },
+  openGraph: { type: "profile", siteName: person.name, locale: "en_US", url: BASE_URL, title, description, firstName: person.givenName, lastName: person.familyName, username: "mojeebdev" },
+  twitter: { card: "summary_large_image", site: "@mojeebdev", creator: "@mojeebdev", title, description },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
