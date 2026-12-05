@@ -13,7 +13,7 @@ export const personEntity = {
   name: person.name,
   givenName: person.givenName,
   familyName: person.familyName,
-  alternateName: ["mojeebdev", "MojeebMotion"],
+  alternateName: ["mojeebdev", "mojeebdev"],
   url: BASE_URL,
   email: `mailto:${contact.personalEmail}`,
   image: { "@type": "ImageObject", contentUrl: `${BASE_URL}${portrait.src}`, caption: portrait.alt },

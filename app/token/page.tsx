@@ -19,7 +19,7 @@ export default function TokenPage() {
         <p className="label">An open letter · October 2026</p>
         <h1 className="token-title">Still building.<br/><em>Still here.</em></h1>
         <p className="token-lead">I’m Mojeeb. I build products, the systems behind them, and the tools that help other builders get discovered. This is why I launched $MOJEEB, my personal creator token.</p>
-        <div className="token-actions"><a href="#why" className="btn btn--primary">Read my story ↓</a><a href="https://x.com/MojeebMotion" className="btn" target="_blank" rel="noopener noreferrer">Follow updates ↗</a></div>
+        <div className="token-actions"><a href="#why" className="btn btn--primary">Read my story ↓</a><a href="https://x.com/mojeebdev" className="btn" target="_blank" rel="noopener noreferrer">Follow updates ↗</a></div>
       </div>
       <div className="token-portrait"><Image src={portrait.src} alt={portrait.alt} width={portrait.width} height={portrait.height} priority sizes="(max-width: 760px) 90vw, 360px" /></div>
     </header>
@@ -36,6 +36,6 @@ export default function TokenPage() {
 
     <section className="token-section"><p className="label">05 / Read before participating</p><h2>Support should be informed.</h2><p>This is a speculative cryptoasset. Prices can fall sharply or become worthless. Liquidity, trading activity and creator fees are not guaranteed. There are no promised returns, redemption rights, or ownership rights in my products or company. The launch, fees and availability remain subject to platform rules and applicable legal requirements.</p><p>Check the launch platform for the final creator-fee configuration and verify the contract details before trading. Please do your own research and never spend money you need for essentials.</p></section>
 
-    <footer className="token-end"><p className="label">A note from me</p><h2>Still learning.<br/>Still shipping.<br/><em>Not giving up.</em></h2><p>Thank you for following the journey, sharing the work, and giving independent builders a chance.</p><div className="token-actions"><a href="https://x.com/MojeebMotion" className="btn btn--primary" target="_blank" rel="noopener noreferrer">Follow @MojeebMotion ↗</a><Link href="/contact" className="btn">Work with me ↗</Link></div><p className="token-small">DYOR · NFA · Last updated October 2026</p></footer>
+    <footer className="token-end"><p className="label">A note from me</p><h2>Still learning.<br/>Still shipping.<br/><em>Not giving up.</em></h2><p>Thank you for following the journey, sharing the work, and giving independent builders a chance.</p><div className="token-actions"><a href="https://x.com/mojeebdev" className="btn btn--primary" target="_blank" rel="noopener noreferrer">Follow @mojeebdev ↗</a><Link href="/contact" className="btn">Work with me ↗</Link></div><p className="token-small">DYOR · NFA · Last updated October 2026</p></footer>
   </article>;
 }

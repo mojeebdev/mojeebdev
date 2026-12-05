@@ -8,4 +8,4 @@
 
 <img src="./profile/snake.svg" width="1080" alt="Animated snake on Mojeeb's real GitHub contribution calendar for the last year.">
 
-[Portfolio](https://mojeeb.xyz) · [BlindspotLab](https://blindspotlab.xyz) · [X](https://x.com/MojeebMotion) · [LinkedIn](https://www.linkedin.com/in/tmojeeb) · [Personal email](mailto:hello@mojeeb.xyz) · [Work email](mailto:mojeeb@blindspotlab.xyz)
+[Portfolio](https://mojeeb.xyz) · [BlindspotLab](https://blindspotlab.xyz) · [X](https://x.com/mojeebdev) · [LinkedIn](https://www.linkedin.com/in/mojeebtitilayo) · [Personal email](mailto:hello@mojeeb.xyz) · [Work email](mailto:mojeeb@blindspotlab.xyz)
