@@ -59,9 +59,9 @@ export const contact = {
   workEmail: "mojeeb@blindspotlab.xyz",
   github: "https://github.com/mojeebdev",
   githubHandle: "mojeebdev",
-  x: "https://x.com/MojeebMotion",
-  xHandle: "@MojeebMotion",
-  linkedin: "https://www.linkedin.com/in/tmojeeb",
+  x: "https://x.com/mojeebdev",
+  xHandle: "@mojeebdev",
+  linkedin: "https://www.linkedin.com/in/mojeebtitilayo",
   studio: "https://blindspotlab.xyz",
 };
 
