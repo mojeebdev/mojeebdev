@@ -14,23 +14,20 @@ export const person = {
 };
 
 /**
- * Portrait.
- * OFFICIAL: the cream-cap, crossed-arms photograph (1122×1402, grey background), committed by Mojeeb on
- *   2026-10-18 as public/portrait/mojeeb-official.png. next/image serves resized AVIF/WebP variants; the
- *   original is never retouched or regenerated. After changing the portrait, run `npm run og:assets`.
- * INTERIM: the 2026-10-15 profile avatar (460×460, grey background).
+ * Portrait. The current source image is public/portrait/mojeeb-titilayo.JPG.
+ * After changing the portrait, run `npm run og:assets` to refresh the embedded social-preview avatar.
  */
 const USE_OFFICIAL_PORTRAIT = true;
 
 const official = {
-  src: "/portrait/mojeeb-official.png",
+  src: "/portrait/mojeeb-titilayo.JPG",
   width: 1122,
   height: 1402,
   /** circular crop: centre on face, keep the cream cap inside the circle */
   circle: { focal: "50% 30%", zoom: 1.75 },
   /** full composition (crossed arms) for /about */
   full: { focal: "50% 40%" },
-  alt: "Mojeeb Titilayo in a cream cap and light-blue shirt, arms crossed, smiling against a plain grey background",
+  alt: "Mojeeb Titilayo",
 };
 
 const interim = {
